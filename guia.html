@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Nuevos</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Guía de Nuevos</h1>
+
+<p class="intro">
+    Aquí encontrarás todo lo necesario para comenzar dentro del rol: desde el funcionamiento de las spins hasta la creación de tu arma, pasiva y habilidades. Este sistema no se basa únicamente en estadísticas, sino en tu creatividad y en la forma en la que desarrollas tu propio estilo de juego.
+
+No importa si estás empezando o si ya tienes experiencia, esta guía está diseñada para que comprendas las bases y puedas desenvolverte sin dificultades. Lee cada apartado con atención, ya que cada decisión influirá en la evolución de tu personaje.
+
+Tu arma es solo el comienzo. La forma en la que la uses depende de ti.
+</p>
+
+<div class="block">
+  <h2>Spins y Pasivas</h2>
+  <p>
+Las spins son un sistema que se utiliza para definir el arma de tu personaje dentro del rol. Funcionan mediante una ruleta: al girarla, obtendrás un arma al azar, y a partir de ese resultado deberás construir todo el estilo de juego de tu personaje.
+
+Una vez que te toque un arma, tendrás que crear tu propia pasiva y dos habilidades iniciales. La administración será la encargada de asignar las estadísticas, pero la pasiva y las habilidades dependen completamente de ti, siempre basándote en las características y virtudes del arma que obtuviste.
+
+Las armas se dividen en diferentes niveles de rareza: Común, Mítico, Legendario, Primera División y New Gen XI. Estas rarezas influyen en el potencial del arma, pero no reemplazan la creatividad del jugador al momento de desarrollarla.
+
+A diferencia de antes, ya no se permite que varios jugadores tengan la misma pasiva. Cada arma debe ser única, y se busca que todos los participantes creen estilos originales, evitando depender de lo más fuerte o “meta” del grupo.
+
+Existen ciertos límites para mantener el equilibrio del rol. No está permitido utilizar metavisión u ojo de depredador desde el inicio, salvo en casos específicos donde esté justificado. Además, las habilidades deben basarse en la versión inicial del personaje (desde su aparición en el anime o manga) hasta el arco de Sub-20 vs Blue Lock Eleven.
+
+Por último, no todos los personajes pueden ser ambidiestros desde el comienzo. Solo casos específicos como Nanase y Ryusei pueden tener esta cualidad desde el inicio, ya que forma parte de sus características naturales.
+
+En resumen, las spins determinan tu arma, pero el desarrollo de tu personaje depende de tu creatividad, respetando las reglas y límites establecidos.  </p>
+</div>
+
+<div class="block">
+  <h2>Orden de rarezas (de menor a mayor)</h2>
+  <p>
+    Común < Mítico < Legendario < Primera División < New gen eleven
+  </p>
+</div>
+
+<div class="block">
+  <h2>¿Cómo conseguir spins?</h2>
+  <p>
+Se pueden obtener participando en actividades organizadas por el staff.  </p>
+</div>
+
+<div class="block">
+  <h2>Conteo de spins</h2>
+  <p>
+En el chat de conteo de spins, cada jugador debe anotar cuántas spins tiene.
+Solo hay que poner:
+Tu rol
+Cantidad de spins
+(No hace falta usar estética, con los datos es suficiente).  </p>
+</div>
+
+<div class="block">
+  <h2>Ruleta de arma</h2>
+  <p>
+1. Primero se usan las spins.
+2. Según el spin que uses, obtendrás una rareza.
+3. Si te gusta la rareza, eliges un número del 1 al 10.
+4. Ese número se gira en la ruleta y determina qué arma te toca dentro de esa rareza.  </p>
+</div>
+
+<div class="block">
+  <h2>Respecto a las armas</h2>
+  <p>
+El arma que te haya salido debe aparecer en tu ficha que mandaste al lobby en el apartado de "Arma".
+Si perdiste tu ficha, pide una copia a un administrador.
+Cada arma da puntos adicionales a tus estadísticas (ejemplo: +17 regate).
+Estos puntos se deben anotar por separado de tus stats base.
+
+Ejemplo:
+Regate base: 70
+Pasiva: +17 Regate
+En tu ficha debes mostrarlo así:
+Regate: 70 + 17 = 87
+
+Y debes pegar la pasiva completa basada en tu arma (se explicó más arriba al respecto a esto, lee por favor) debajo de tu ficha (en el mismo texto)
+⚠️ Cada vez que hagas una acción de rol, debes enviar tu ficha junto a la acción.
+</p>
+</div>
+
+<div class="block">
+  <h2>Puntos Extra</h2>
+  <p>
+    En las actividades de la administración también se otorgan puntos extras (También en el cumpleaños de algún administrador).
+También en la página de reglas de juego, podrás saber de que otras maneras puedes ganar puntos. (Gol, Asistencia y partido ganado)
+Estos se sumarán directamente a tus stats base.
+En tu ficha puedes poner (esto es opcional) como te ganaste esos puntos
+
+Ejemplo:
+Regate inicial: 70
+Ganaste +4 puntos en una actividad.
+Nuevo regate base: 74
+
+Si no sabes cual es tu punto inicial, es el primer numero que aparece en tu ficha, (el que aparece entre parentesis)
+ </p>
+</div>
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>

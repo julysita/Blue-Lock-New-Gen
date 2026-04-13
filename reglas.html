@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reglas de Juego</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Reglas de juego</h1>
+
+
+<div class="block">
+  <h2>Sistema de Juego</h2>
+  <p>
+    Aquí, cada acción desencadena una reacción. Cada movimiento que realices tendrá una consecuencia directa o indirecta. Si un rival te toca de forma física —aunque sea con la yema de los dedos— eso se considera un duelo automático, y será resuelto mediante una ruleta. Esto no se limita a empujones o choques; si estás controlando, regateando o simplemente haciendo malabares para impresionar a los fotógrafos, y alguien decide interrumpirte, entonces eso es un intento de defensa. Y ahí se empieza el Duelo de Defensa vs Regate. ¿Están corriendo para ganarle la espalda al rival o evitar una presión alta? Entonces entran al terreno de Velocidad vs Velocidad, donde su capacidad de reacción marcará la diferencia entre escapar o ser devorados. Y no, diamantes en bruto... esto no es todo. Existen muchos otros duelos posibles, tantos como ideas existan en una mente egoísta que no teme arriesgar. El campo es un tablero… y cada pieza puede volverse letal.
+Pero atención, cerebros sin imaginación: también puedes anular una jugada del rival si lo sorprendes con lógica pura. Si tu adversario pensó que irías a la derecha y decidiste cortar hacia la izquierda, su cálculo queda anulado por tu osadía. Sin embargo, no te emociones. Anular no significa quedar libre. Aun cuando canceles la acción rival, si la situación lo permite, podrías entrar en un nuevo duelo. Porque todo —absolutamente todo— depende de la lógica de la acción y de la reacción. ¿Crees que es injusto? ¿Vas a llorar por ello? No quiero quejas, no quiero llantos. Quiero ver a monstruos que entiendan que esto no es una guardería con uniforme. Aquí no hay premios por ser ñiños buenos. Y para que lo graben bien: las únicas acciones que no requieren reacción(Velocidad × Velocidad) son puntear el balón y barrerse. Tómenlo en cuenta si quieren sobrevivir. Ahora vayamos a lo verdaderamente interesante… El guardián del infierno: el portero. Cada campo está resguardado por un ser que no duda, no flaquea y no simpatiza con sus sueños de marcar un gol: el Blue Lock Man, un portero artificialmente perfeccionado para rechazar los tiros más mediocres. Este ente cuenta con una probabilidad base del 150% de reacción. No parece mucho... hasta que ves tu disparo más hermoso detenido como si fuera un maldito pase de práctica. Y aún peor: no puedes eliminar la posibilidad de que tu tiro se vaya al palo o fuera,con un 15% de probabilidad cada uno. Tirar no garantiza nada. Solo aumenta la tensión. Porque si el portero reacciona a tiempo, se activa un duelo 50/50: puede fallar o detenerlo. Y si lo detiene, habrá saque de portero, con un alcance de hasta 29 metros desde su área.¿Nadie lo recibe? Entonces el balón queda suelto. Un regalo... para el más egoísta del campo. ¿Tu tiro fue bueno pero chocó con el palo? No llores todavía niño genio, porque aún hay un rayo de esperanza: Un 40% de posibilidad de que el balón rebote dentro. Y un 60% de que se rechace y vuele unos 16 metros en una sola dirección. Si el disparo fue por la banda derecha, el rebote irá hacia la izquierda, cayendo justo en el lado opuesto del centro. Aprende a leer esos rebotes. A veces el gol no está en el disparo, sino en el segundo intento. Solo los verdaderos egoístas entienden eso.
+Ahora bien, si eres un inútil total y tu disparo se va directamente fuera... No hay segunda oportunidad. No hay milagros. Solo la amarga realidad de tener que caminar al centro del campo y ver cómo tu jugada se esfuma en el olvido mientras el rival saca desde el fondo. Fallaste. Y nadie lo va a olvidar.
+ </p>
+</div>
+
+<div class="block">
+  <h2>Puntos</h2>
+  <p>
+    Ganar un partido: 6 puntos
+Asistencias: 5 Puntos
+Goles: 6 punto
+  </p>
+</div>
+
+<div class="block">
+  <h2>Sistema de lógica</h2>
+  <p>
+ 
+    Velocidad vs Velocidad
+Este duelo se da cuando dos jugadores compiten por alcanzar un mismo objetivo (balón o jugador en movimiento). La ruleta se activa si ambos tienen posibilidad real de llegar primero. No se activa si uno de los jugadores ya está claramente mejor posicionado o en ventaja por ubicación. En casos donde se utilice el duelo para reposicionarse, se permite avanzar hasta 12 metros en una acción o hasta 36 si hay intercambio de pases u otra interacción.
+Reducciones por distancia en velocidad
+* 16-19m: -13%
+* 20-27m: -17%
+* 28-35m: -25%
+* 36-39m: -30%
+* 40-59m: -50%
+* 60-71m: -75%
+* 72-84m: -80%
+* 85-90m: -90%
+
+Velocidad vs Pase/Tiro
+Este enfrentamiento ocurre cuando un jugador corre directamente hacia una pelota en trayecto, ya sea pase o tiro. También se aplica la misma reducción de velocidad por distancia que en velocidad vs velocidad. Se evita utilizando bien los lapsos de tiempo para posicionarse antes del trayecto de la pelota.
+Pase o Tiro vs Defensa
+Un defensor puede interceptar un pase o un tiro si logra colocarse en la ruta de la pelota. En los tiros, si el jugador que remata no está a menos de 20 metros de la portería, sus puntos de tiro se reducen. En caso de rechazar un disparo, el balón puede desviarse en tres direcciones posibles, elegidas por ruleta. Si el balón rebota fuera, un tercer jugador podrá alcanzarlo, pero con una penalización del 80% a los puntos de tiro. Los pases también tienen una distancia máxima de 20 metros para mantener sus puntos sin reducción. Por encima de 10 metros, técnicas especiales como rabona o cabeceo también sufren reducción.
+Reducciones por distancia en pase/tiro
+* 11-20m (rabona o cabeceo): -35%
+* 21-27m: -25%
+* 28-35m: -37%
+* 36-40m: -50%
+* 41-50m: -65%
+* 51-65m: -75%
+* 66-75m: -82%
+* 76-90m: -90%
+
+Físico vs Físico
+Este duelo se presenta cuando ambos jugadores usan el cuerpo para impedir o forzar una acción (por ejemplo, proteger el balón, presionar, o cortar el avance). Se activa ruleta si ambos se enfrentan directamente con sus cuerpos y no hay una clara ventaja de uno sobre el otro. Puede evitarse si el movimiento físico es breve, bien ejecutado o estratégicamente posicionado sin forzar un contacto directo evidente.
+
+Regate vs Defensa
+Es menos frecuente, pero ocurre cuando un regate es interceptado de manera directa, como un caño bloqueado o un sombrerito que es cortado con el pecho. Si la defensa anticipa correctamente el movimiento técnico, se entra en duelo para ver quién logra completar su acción.
+
+Reglas generales adicionales
+– No puede haber intervención de un tercer jugador durante un duelo 1v1. Debe esperar a que ese enfrentamiento termine antes de interactuar.
+– La manipulación de personajes aliados solo permite posicionarlos, avanzar semi-corriendo y realizar simulaciones (amagues, pases o tiros). No pueden defender, presionar ni robar el balón. Si un jugador rolea ignorando estas limitaciones, se considera que el balón fue robado automáticamente por el personaje manipulado.
+
+Sistema de Anulación
+La anulación busca evitar los duelos directos por ruleta, actuando de forma estratégica para romper el control del rival.
+
+Anulación sin balón
+Se refiere a neutralizar acciones rivales antes de que se concreten, usando desequilibrio, bloqueos o robos limpios sin necesidad de contacto físico constante. Por ejemplo, interceptar una bicicleta con un punteo y posterior aceleración antes de que el rival complete la acción.
+
+Anulación con balón
+Es lo mismo, pero mientras se tiene la posesión. Se trata de evitar que el rival interrumpa el control mediante acciones inteligentes como paredes, engaños o retención técnica para evitar el contacto directo.
+Capacidades especiales
+Habilidades como control absoluto, regates rápidos, tiros curvos o fluidez con balón serán otorgadas por las pasivas. Cada una tendrá un apartado que indicará qué tipo de capacidades entrega.
+  </p>
+</div>
+
+<div class="block">
+  <h2>Sistema de balance</h2>
+  <p>
+El balance del sistema se implementa con el objetivo de garantizar una experiencia de juego justa, coherente y disfrutable para todos los participantes. Buscamos que el sistema de Roleplay fomente la creatividad y la competencia sana, evitando abusos mecánicos que puedan romper la dinámica del partido o perjudicar la experiencia colectiva.
+A continuación, se detallan los ajustes de balance actualmente vigentes, los cuales deben ser respetados de manera obligatoria durante el desarrollo de los encuentros.
+
+Posicionamiento en la cancha
+Antes del inicio del partido, todos los jugadores deberán indicar de forma clara y obligatoria la posición que ocupan dentro del campo, sin excepciones.
+¿Por qué es obligatorio?
+La ausencia de un posicionamiento previo permite que un jugador se ubique narrativamente donde más le convenga en cada post, ya sea para:
+1- Anular acciones del rival.
+2- Forzar ruletas favorables.
+3- Aparecer en zonas del campo sin justificación previa.
+Para evitar este tipo de abusos, al ingresar al campo debe mencionarse explícitamente la posición de cada jugador antes del pitido inicial.
+Importante:
+Si un jugador no especifica su posición previa, el post podrá ser anulado por considerarse TP (teletransporte), ya que no existe una referencia válida de su ubicación dentro del campo al inicio de la jugada.
+
+Mano blanca
+¿Qué es la mano blanca?
+La mano blanca es un recurso narrativo que permite especificar acciones del rival que este no redactó, a diferencia de la mano negra, que implica la manipulación directa y forzada de acciones ajenas.
+La mano blanca no recibe un nerfeo, pero sí un ajuste de balance, ya que debe utilizarse con criterio, coherencia y moderación.
+¿Qué se puede influir mediante mano blanca?
+Siempre y cuando el rival no haya especificado claramente el aspecto en cuestión, se puede influir en elementos como:
+- El control del balón.
+- La reacción del oponente.
+- Si el rival se mueve o permanece estático.
+- La velocidad de una acción (cuando no se aclara si es rápida o lenta).
+- La distancia entre jugadores (por ejemplo, metros al arco al momento de rematar).
+- Si corre con o sin balón.
+- El tipo de marcaje aplicado y si este se mantiene o se pierde.
+También aplica en situaciones de choques físicos, permitiendo narrar una embestida del rival sin tocar el balón para forzar una falta, siempre que sea coherente con la escena.
+⚠️ Uso indebido:
+Si la mano blanca se utiliza para especificar acciones que no corresponden, exagerar situaciones o forzar resultados, el post podrá ser anulado en su totalidad.
+
+Manipulación sobre compañeros (Velocidad)
+La manipulación sobre compañeros siempre ha estado sujeta a ciertas limitaciones. Entre ellas, se establece que el movimiento de un compañero manipulado es semi-corriendo, tal como se indica en las normas generales.
+Debido a esto:
+En cualquier acción que involucre un duelo donde el compañero deba utilizar su velocidad, se aplicará automáticamente una reducción del 30% a dicha estadística.
+Esta reducción busca mantener coherencia narrativa y mecánica, evitando ventajas injustificadas al manipular acciones de terceros.
+Este ajuste es permanente y se aplica sin excepción en situaciones donde la velocidad sea un factor determinante.
+
+Uso de pierna mala
+Hasta el momento, la condición de ser ambidiestro funcionaba únicamente como un título sin impacto real en el juego. Para darle un uso mecánico concreto y equilibrado, se implementa el siguiente ajuste:
+Cada vez que un jugador realice un disparo, pase largo o centro con su pierna menos hábil, sufrirá una reducción del 50% (-50%) en la estadística correspondiente:
+Tiro, en caso de remates.
+Pase, en caso de envíos largos o centros.
+
+Extra – Mano blanca aplicada
+Si un rival no especifica con qué pierna realiza la acción, se permite aplicar mano blanca para asumir que utiliza su pierna menos hábil, haciendo que la reducción correspondiente entre en efecto.
+
+Este cambio busca:
+Darle peso real a la ambidestreza.
+Fomentar una narración más detallada.
+Evitar acciones genéricas sin consecuencias mecánicas.
+</p>
+</div>
+
+<div class="block">
+  <h2>Acerca de la pausa</h2>
+  <p>
+La pausa es un recurso que se utiliza durante el rol para organizarse mejor con tu equipo y tener tiempo para responder de forma estratégica.
+
+Puede ser solicitada por ti o por cualquier miembro de tu equipo después de un rol rival. Su función principal es darte tiempo para pensar tu jugada y coordinar con los demás.
+
+De forma normal, cada vez que alguien hace un rol (sea tu equipo o el rival), el otro equipo tiene un máximo de 2 horas para responder, sin necesidad de pedir pausa. Ese es el tiempo base de respuesta.
+
+Si consideran que necesitan más tiempo, pueden pedir una pausa. Cuando se activa, se otorgan 12 horas en total para responder y planificar.
+
+Además, existe la opción de pedir “pausa y extensión”. En ese caso, a las 12 horas de la pausa se le suman 12 horas adicionales, dando un total de 24 horas.
+</P>
+</div>
+
+<div class="block">
+  <h2>MUY IMPORTANTE</h2>
+  <p>
+    Si haces pausa, antes de postear debes decir que se quita la pausa, si no, tu rol es ANULADO. Tampoco se puede borrar tu rol o editarlo una vez que se envió.
+</P>
+</div>
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>

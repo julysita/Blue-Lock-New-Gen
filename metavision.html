@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metavision</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Sistema de metavisión</h1>
+
+
+<div class="block">
+  <h2>¿Qué es la metavision?</h2>
+  <p>
+    Este post está dirigido a integrantes que aún no comprenden del todo el concepto de Meta Visión. La Meta Visión es una habilidad futbolística avanzada que permite a un jugador leer y anticipar el desarrollo del juego de manera excepcional. No se trata simplemente de tener una buena visión en el campo, sino de utilizar simultáneamente la visión central y periférica para escanear continuamente el terreno de juego, detectando posiciones, movimientos y patrones de todos los jugadores en tiempo real. Esta habilidad requiere una percepción visual extremadamente aguda, capaz de captar tanto los detalles inmediatos (como la ubicación del balón o rivales cercanos) como los movimientos lejanos que puedan influir en la jugada. Pero la Meta Visión no es solo visual: también implica un proceso mental de alto rendimiento, donde el jugador debe procesar rápidamente toda la información recopilada, analizando variables como distancias, trayectorias, velocidad, ángulos de pase y posibles reacciones de los oponentes. La Meta Visión permite anticipar decisiones rivales antes de que ocurran, calcular rutas de desmarque, detectar brechas en la defensa y coordinar movimientos ofensivos o defensivos en fracciones de segundo. Es una habilidad que, más allá de la percepción visual, exige una gran capacidad analítica, velocidad de pensamiento y perfecta sincronización entre mente y cuerpo para actuar con precisión en tiempo real. Desarrollar la Meta Visión significa alcanzar un nivel de comprensión del juego donde el jugador se convierte en el núcleo del campo, controlando no solo su propio rendimiento, sino también la dinámica colectiva de todos los jugadores. Sin embargo, perfeccionar esta habilidad requiere una visión de juego a nivel mundial, pues desafía los límites de la percepción humana. Su uso demanda mantener la concentración bajo presión extrema, lo que puede causar un desgaste físico y mental significativo en jugadores que no han adaptado su cuerpo a este ritmo (esto último no aplica dentro del rol).
+</p>
+</div>
+
+<div class="block">
+  <h2>Meta visión incompleta</h2>
+  <p>
+(Ejemplos: Niko Ikki, Hiori Yo, Charles Chevalier, Aiku sub 20)
+La Meta Visión Incompleta es la fase inicial, donde el jugador ha desarrollado cierta capacidad para leer el juego, pero aún depende de momentos puntuales de lucidez. Todavía no ha conseguido realizar un escaneo constante y automático del campo. Jugadores como Niko, Hiori o Charles poseen buena percepción periférica y pueden anticipar algunas jugadas mediante lectura táctica, pero su visión de juego sigue basándose en intuiciones momentáneas o en reacciones a jugadas que se desarrollan frente a ellos. Detectan espacios y grietas únicamente cuando la situación se lo permite, pero carecen de la capacidad para redirigir o controlar el flujo del partido de manera constante. En este estado, la velocidad de procesamiento mental es limitada, y ajustar sus acciones en tiempo real a los cambios del juego puede ser complicado. Además, al estar tan centrados en predecir el futuro inmediato, tienden a perder detalles del presente, lo que impide que visualicen el campo con la misma claridad que alguien con Meta Visión Base o superior a las mencionadas a continuación.
+
+* Limitación principal:
+La visión depende de momentos puntuales. Falta constancia y capacidad de lectura total del campo en tiempo real.
+
+* Punto fuerte:
+Pueden detectar errores o huecos tácticos cuando las condiciones se alinean, gracias a una intuición táctica sólida.  </p>
+</div>
+
+<div class="block">
+  <h2>Meta visión Base</h2>
+  <p>
+(Ejemplos: Karasu Tabito, Reo Mikage, Oliver Aiku de la NEL)
+La Meta Visión Base representa el siguiente nivel. Aquí, el jugador ya ha integrado la habilidad de escanear el campo de manera constante y ordenada. Jugadores como Karasu, Reo y Aiku son capaces de leer movimientos no solo de los jugadores que poseen el balón, sino también de aquellos ubicados en zonas menos evidentes. Su visión periférica está bien desarrollada, lo que les permite prever rutas de pase, anticipar intercepciones y ajustar su posición para controlar espacios. Sin embargo, su procesamiento aún tiene un margen de error: requieren mantener un ritmo mental estable para no verse sobrepasados y pueden ser vulnerables ante rivales con improvisación superior o Meta Visión Refinada. La diferencia principal respecto a la versión Incompleta es la constancia: ya no dependen de momentos de lucidez, sino que manejan la información visual en flujo continuo. A pesar de esto, aún no tienen la capacidad de manipular las variables del partido a voluntad.
+
+* Limitación principal:
+Pueden ser desbordados por rivales con improvisación inesperada. Su control aún no alcanza el nivel de manipulación del ritmo.
+
+* Punto fuerte:
+Lectura constante y visión periférica funcional. Capacidad para tomar decisiones tácticas en movimiento de forma sostenida.
+</p>
+</div>
+
+
+<div class="block">
+  <h2>Meta visión Refinada</h2>
+  <p>
+(Ejemplo: Isagi Yoichi)
+La Meta Visión Refinada es la etapa donde el jugador convierte su percepción en un arma ofensiva y defensiva de control total. Un jugador como Isagi Yoichi no solo observa el campo, sino que actúa como el núcleo del flujo de la jugada, anticipando con precisión milimétrica las acciones de rivales y compañeros. Es capaz de calcular rutas, espacios, ángulos de pase y sincronización con una visión panorámica de 360°, permitiéndole prever múltiples escenarios simultáneos y elegir la opción más ventajosa en tiempo real. A diferencia de las etapas anteriores, Isagi no reacciona: moldea la jugada. Sin embargo, su mayor limitación es su dependencia en la evolución constante de su procesamiento mental y físico, pues aún es vulnerable ante rivales que alteren el ritmo con improvisaciones inesperadas o talento bruto (como Shidou).
+
+* Limitación principal:
+Dependencia de la lógica del juego. Le cuesta adaptarse a jugadas irracionales o a improvisaciones extremas.
+
+* Punto fuerte:
+Dominio estratégico del campo. Capacidad de prever escenarios simultáneos y tomar la mejor decisión con mayor precisión.
+</p>
+</div>
+
+<div class="block">
+  <h2>Meta visión Perfeccionada</h2>
+  <p>
+    (Ejemplos: Michael Kaiser, Sae Itoshi)
+La Meta Visión Perfeccionada es el punto máximo. Es la versión definitiva donde el jugador no solo controla la lectura del campo, sino que también es capaz de manipular las decisiones y acciones de los demás jugadores a su antojo. Jugadores como Kaiser y Sae no solo anticipan los movimientos, sino que crean situaciones donde fuerzan al rival a reaccionar exactamente como ellos desean. Su procesamiento visual y mental es tan avanzado que son capaces de prever no solo la jugada inmediata, sino también las reacciones en cadena que sus decisiones generarán en los próximos segundos. En esta etapa, el jugador no "lee" el partido: lo diseña. Pueden controlar el ritmo, el espacio y el tiempo, dominando cada detalle del campo sin perder precisión, incluso bajo la máxima presión. Solo jugadores de élite, o aquellos con improvisación caótica (como Shidou Ryusei), pueden desestabilizar su control, pero incluso esos factores suelen estar previstos dentro de sus cálculos, dándoles margen para reaccionar sin ser afectados de forma significativa.
+
+* Limitación principal:
+Jugadores con improvisación irracional o talento disruptivo pueden alterar su control durante breves momentos.
+
+* Punto fuerte:
+Manipulan el flujo del partido a voluntad. Dominan cada decisión, cada espacio y cada segundo del encuentro como si fueran dueños del campo.
+</p>
+</div>
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>

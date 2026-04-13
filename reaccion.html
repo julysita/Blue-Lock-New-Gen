@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reacción química</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Reacciones químicas</h1>
+
+
+<div class="block">
+  <h2>Sistema de reacción química</h2>
+  <p>
+Una Reacción Química no es una técnica prefabricada ni una asociación creada por conveniencia. Es un fenómeno que surge cuando dos egos comparten suficiente tiempo dentro del campo como para comprenderse sin necesidad de palabras. Cuando esto ocurre, ambos jugadores comienzan a anticipar las decisiones del otro de forma natural, conectando sus estilos individuales hasta crear una jugada que ninguno podría alcanzar por sí solo. No se trata de obedecer una táctica ni de cumplir un rol subordinado. Una reacción química nace cuando dos jugadores mantienen intacta su individualidad y, aun así, logran potenciarse mutuamente. Cada uno continúa jugando como desea, pero la interacción entre sus estilos produce una sinergia superior.
+</p>
+</div>
+
+<div class="block">
+  <h2>Condiciones para que surja una Reacción Química</h2>
+  <p>
+    Para que una reacción química sea válida dentro del juego, deben cumplirse las siguientes condiciones:
+
+→ Jugada espontánea: la acción debe surgir de forma natural dentro de la narrativa del partido, sin depender de órdenes tácticas rígidas o jerarquías forzadas.
+
+→ Estilos individuales intactos: ambos jugadores deben demostrar su estilo propio durante la jugada, sin limitarse a apoyar o servir únicamente al otro.
+
+→ Potenciación mutua: la jugada debe evidenciar cómo cada jugador eleva el nivel del otro, creando una acción que supere lo que podrían lograr por separado.
+
+→ Nivel individual máximo: el segundo jugador no puede actuar como simple asistente o soporte pasivo (ejemplo negativo: un jugador que solo sirve para alimentar al otro sin mostrar su propio nivel).
+</p>
+</div>
+
+<div class="block">
+  <h2>¿Cómo Activar una reacción química?</h2>
+  <p>
+    Para activar una reacción química dentro de un partido, debe existir una narración clara de una jugada conjunta, realizada en un post coordinado o consecutivo, donde:
+
+Ambos jugadores ejecuten acciones libres y fieles a su estilo individual.
+
+Se establezca una conexión narrativa y mecánica entre sus habilidades o capacidades.
+
+El resultado sea una jugada sinérgica que represente una nueva dimensión del talento combinado de ambos jugadores.
+
+Si la jugada cumple con estos elementos, puede considerarse la base para una reacción química.
+
+✦ Beneficios de una Reacción Química (cuando se valida)
+
+Una vez que la reacción química sea reconocida, la dupla obtiene:
+
+• Un nombre personalizado para la reacción química que represente la identidad del dúo.
+
+• Una pasiva compartida, que simboliza la conexión permanente entre ambos jugadores cuando comparten campo.
+
+• Una habilidad de activación, que representa la ejecución directa de esa sinergia en una jugada concreta.
+
+• Bonificaciones específicas dependiendo del estilo de los jugadores involucrados.
+
+Estas bonificaciones reflejan cómo se complementan sus talentos.
+</p>
+</div>
+
+<div class="block">
+  <h2>Ejemplos de bonificaciones según estilo</h2>
+  <p>
+    Las ventajas de la reacción química dependerán del tipo de jugadores que formen la dupla:
+
+• Pasador + Tirador: mejora en la precisión del pase, ángulos de remate y velocidad de ejecución del disparo.
+
+• Regateador + Regateador: jugadas de regate encadenado con reducciones adicionales en la defensa rival.
+
+• Defensor + Atacante: robos seguidos de contraataques inmediatos con mejoras en velocidad, regate y tiro en la transición ofensiva.
+
+• Creador + Finalizador: generación de espacios y oportunidades de disparo con reducción en la reacción defensiva del rival.
+
+• Polivalente + Polivalente: adaptación total dentro de la jugada, permitiendo intercambiar roles ofensivos y defensivos en la misma secuencia, con mejoras equilibradas en tiro, físico, pase, regate, velocidad y defensa durante las combinaciones entre ambos.
+
+Cada reacción química es única y se diseña según el estilo específico de los jugadores involucrados.
+</p>
+</div>
+
+
+<div class="block">
+  <h2>Pasiva compartida de la Reacción Química</h2>
+  <p>
+   La reacción química genera una pasiva conjunta que representa la conexión permanente entre ambos jugadores. Esta pasiva solo puede activarse cuando los dos jugadores se encuentren en el campo dentro del mismo equipo y refleja su capacidad de sincronizar decisiones, anticipar movimientos y coordinar acciones ofensivas o defensivas sin necesidad de comunicación explícita.
+
+Dependiendo de la naturaleza de la reacción, esta pasiva puede otorgar beneficios como:
+
+• Incrementos situacionales en estadísticas cuando interactúan entre sí.
+
+• Reducciones en las capacidades defensivas u ofensivas rivales durante jugadas combinadas.
+
+• Mejora en la lectura mutua del juego y ejecución de jugadas sincronizadas.
+</p>
+</div>
+
+
+<div class="block">
+  <h2>Habilidad de activación de la Reacción Química</h2>
+  <p>
+Además de la pasiva compartida, cada reacción química incluye una habilidad activa que representa la ejecución máxima de la sinergia entre ambos jugadores. Esta habilidad permite realizar una jugada combinada especial, en la que ambos estilos se fusionan para producir una acción ofensiva o defensiva de alto impacto.
+
+Al activarse:
+
+• Puede potenciar las estadísticas implicadas en la jugada.
+
+• Puede ignorar o disminuir ciertas reducciones dependiendo del tipo de reacción química.
+
+Cada habilidad activa tendrá un cooldown, especialmente si se repite la misma reacción dentro del partido.
+</p>
+</div>
+
+<div class="block">
+  <h2>Proceso de aprobación</h2>
+  <p>
+    Para que una reacción química sea oficial dentro del sistema del rol:
+
+• La dupla debe redactar su reacción química como si fuera una sinergia de pasivas.
+
+• Debe incluir nombre, pasiva compartida (bonificaciones), habilidad de activación y efectos de la habilidad.
+
+• La reacción química debe enviarse a administración para su revisión y aprobación.
+
+Solo después de ser aprobada podrá utilizarse oficialmente dentro de los partidos.
+</p>
+</div>
+
+<div class="block">
+  <h2>IMPORTANTE</h2>
+  <p>
+    • Las reacciones químicas no pueden forzarse mediante vínculos artificiales o relaciones desequilibradas.
+
+• Solo jugadores que se reconocen como iguales dentro del campo pueden desarrollarlas.
+
+• Un jugador puede tener más de una reacción química, pero solo una puede activarse por post.
+
+• Para crear una reacción química, los jugadores deben haber tenido contacto previo dentro del campo. Esto puede ocurrir de dos formas:
+
+• Habiendo jugado juntos en el mismo equipo durante un partido oficial o actividad (Cementerio, Fútbol Tenis, simulaciones, etc.).
+
+• Habiéndose enfrentado directamente como rivales dentro de un partido, permitiendo que ambos egos comprendan el estilo del otro a través del choque en el campo (ejemplo: jugadores que desarrollan respeto mutuo tras enfrentarse, como ocurre con ciertas dinámicas en Blue Lock, similar al caso de Nagi y Bachira).
+
+Este contacto previo es lo que permite que ambos jugadores reconozcan el potencial del otro y comprendan cómo interactúan sus estilos.
+</p>
+</div>
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>

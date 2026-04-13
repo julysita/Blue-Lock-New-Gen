@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Evolución</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Evolución de pasivas</h1>
+
+
+<div class="block">
+  <h2>Sistema de Evolución</h2>
+  <p>
+    Los puntos de evolución permiten a los personajes evolucionar sus armas, ¿de qué manera? Al principio iniciamos con las versiones más débiles de las pasivas (mayoría inicios de Blue Lock a Sub 20 vs Blue Lock) de lo que se mostró en pasivas, ya se explicó cómo se hace las armas por la ruleta pero aquí venimos a explicar qué partes se desbloquean. Al principio, (ejemplos de Isagi Yoichi) la adaptabilidad tiene 9 turnos globales de adaptarte, pero cuando al momento de evolucionar progresas desbloqueando la metavisión (imperfecta al principio) reduciendo el tiempo de adaptarte, mejorando la metavisión y tus estadísticas como conseguir la capacidad de hacerte una habilidad basada en “genio de la adaptabilidad”, lo mismo pasa con armas como Kaiser que al principio tiene un Kaiser Impact menos potente (la habilidad que te hagas) y no tienes la metavisión ni ojo de depredador desde el inicio. ¿A cada cantidad de puntos de evolución se desbloquean más características? Ahora lo diré.
+
+15 puntos: Primera habilidad
+
+30 puntos: Segunda habilidad
+
+45 puntos: Tercera habilidad (flow o evolucionar una habilidad) (desbloqueable metavisión/ojo de depredador [según tu arma tienes o no] [en el caso de Michael Kaiser tiene ambos en dos módulos])
+
+60 puntos: Cuarta habilidad (flow o evolucionar una habilidad) (desbloqueable metavisión/ojo de depredador [según tu arma tienes o no] [en el caso de Michael Kaiser tiene ambos en dos módulos])
+
+75 puntos: Evolucionar habilidad (normal o flow) (desbloqueable metavisión/ojo de depredador [según tu arma tienes o no] [en el caso de Michael Kaiser tiene ambos en dos módulos])
+
+Cada vez que se consiga 15 puntos evoluciona la pasiva también con los puntos asignados (es decir, sube 10 puntos en cada estadística principal y 5 puntos en el resto). Además, puedes ir desarrollando más tus habilidades basándose en las virtudes y características del arma que obtuviste.
+</p>
+</div>
+
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>

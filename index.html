@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue lock next Gen</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.6);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{color:white;overflow-x:hidden;}
+
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.4);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+  z-index:10;
+}
+
+nav a{color:white;text-decoration:none;font-size:13px;}
+nav a:hover{color:var(--main);} 
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:3rem;
+  color:var(--main);
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{50%{text-shadow:0 0 30px var(--main);}}
+
+.olfato{
+  padding:14px 35px;
+  border:2px solid var(--main);
+  border-radius:50px;
+  background:transparent;
+  color:white;
+  cursor:pointer;
+}
+
+/* SECCIONES INTRO */
+.sections{
+  display:none;
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section{
+  background:linear-gradient(145deg, rgba(0,255,225,0.08), rgba(10,15,30,0.8));
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:40px;
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(0,255,225,0.15);
+  box-shadow:0 0 25px rgba(0,255,225,0.08);
+  opacity:0;
+  transform:translateY(40px) scale(.98);
+  animation:fadeUp .8s forwards;
+  transition:.4s;
+}
+
+.section:hover{
+  transform:scale(1.02);
+  box-shadow:0 0 40px rgba(0,255,225,0.2);
+}
+
+.section h3{
+  font-size:22px;
+  margin-bottom:10px;
+  color:var(--main);
+}
+
+.section p{
+  opacity:.75;
+  margin-bottom:15px;
+  line-height:1.6;
+}
+
+.section a{
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:30px;
+  border:1px solid var(--main);
+  color:var(--main);
+  text-decoration:none;
+  transition:.3s;
+}
+
+.section a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* separación visual extra */
+.section::after{
+  content:"";
+  display:block;
+  width:60%;
+  height:1px;
+  margin:25px auto 0;
+  background:linear-gradient(to right, transparent, rgba(0,255,225,0.3), transparent);
+}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* agregamos más delays para nuevas secciones */
+.section:nth-child(9){animation-delay:1.8s}
+.section:nth-child(10){animation-delay:2s}
+.section:nth-child(11){animation-delay:2.2s}
+  display:none;
+  padding:40px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.section{
+  background:var(--glass);
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+  backdrop-filter:blur(10px);
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp .8s forwards;
+}
+
+.section:nth-child(1){animation-delay:.2s}
+.section:nth-child(2){animation-delay:.4s}
+.section:nth-child(3){animation-delay:.6s}
+.section:nth-child(4){animation-delay:.8s}
+.section:nth-child(5){animation-delay:1s}
+.section:nth-child(6){animation-delay:1.2s}
+.section:nth-child(7){animation-delay:1.4s}
+.section:nth-child(8){animation-delay:1.6s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.section h3{margin-bottom:8px;}
+.section p{opacity:.8;margin-bottom:10px;}
+.section a{color:var(--main);text-decoration:none;}
+
+/* ROMPECABEZAS */
+.puzzle{
+  position:fixed;
+  top:-30px;
+  font-size:22px;
+  animation:fall linear;
+  pointer-events:none;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(120vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<nav>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="hero" id="hero">
+  <h1>OLFATO DE GOL</h1>
+  <button class="olfato" id="olfato">Despertar</button>
+</div>
+
+<div class="sections" id="sections">
+
+  <div class="section">
+    <h3>Guía de nuevos</h3>
+    <p>Aprende desde cero cómo funciona el sistema y cómo iniciar tu camino.</p>
+    <a href="guia.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Reglas de juego</h3>
+    <p>Todo lo necesario para entender los partidos y sus mecánicas.</p>
+    <a href="reglas.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Historia</h3>
+    <p>Descubre el origen del proyecto y su evolución.</p>
+    <a href="historia.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Sistema de evolución</h3>
+    <p>Mejora tu jugador y alcanza nuevas etapas.</p>
+    <a href="evolucion.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Entrenamientos</h3>
+    <p>Entrena para potenciar tus habilidades y estadísticas.</p>
+    <a href="entrenamientos.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Mercado de pases</h3>
+    <p>Compra, vende y negocia jugadores dentro del sistema.</p>
+    <a href="mercado.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Equipos y filosofías</h3>
+    <p>Explora los equipos y sus estilos únicos de juego.</p>
+    <a href="equipos.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Tipos de Metavisión</h3>
+    <p>Comprende las diferentes formas de lectura de juego y percepción avanzada.</p>
+    <a href="metavision.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Reacción Química</h3>
+    <p>Sincronización entre jugadores que desbloquea jugadas únicas.</p>
+    <a href="reaccion.html">Ir →</a>
+  </div>
+
+  <div class="section">
+    <h3>Flujo</h3>
+    <p>El estado máximo donde el jugador alcanza su mejor versión.</p>
+    <a href="flujo.html">Ir →</a>
+  </div>
+
+</div>
+
+<script>
+const btn = document.getElementById('olfato');
+
+btn.onclick = () => {
+
+  // lluvia de rompecabezas
+  for(let i=0;i<30;i++){
+    const p = document.createElement('div');
+    p.className='puzzle';
+    p.textContent='🧩';
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=3+Math.random()*3+'s';
+    document.body.appendChild(p);
+
+    setTimeout(()=>p.remove(),6000);
+  }
+
+  // transición
+  document.getElementById('hero').style.display='none';
+  document.getElementById('sections').style.display='block';
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equipos y Filosofía</title>
+
+<style>
+:root{
+  --main:#00ffe1;
+  --glass:rgba(10,15,30,0.65);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  color:white;
+  overflow-x:hidden;
+}
+
+/* VIDEO */
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  filter:brightness(.35);
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9));
+  z-index:-1;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  padding:12px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{color:var(--main);} 
+
+/* CONTENEDOR */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 50px;
+}
+
+/* TITULO */
+h1{
+  text-align:center;
+  font-size:2.5rem;
+  color:var(--main);
+  margin-bottom:20px;
+  animation:glow 3s infinite;
+}
+
+@keyframes glow{
+  50%{text-shadow:0 0 25px var(--main);} 
+}
+
+.intro{
+  text-align:center;
+  opacity:.8;
+  margin-bottom:40px;
+}
+
+/* BLOQUES */
+.block{
+  background:var(--glass);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(0,255,225,0.15);
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .8s forwards;
+}
+
+.block:nth-child(2){animation-delay:.2s}
+.block:nth-child(3){animation-delay:.4s}
+.block:nth-child(4){animation-delay:.6s}
+.block:nth-child(5){animation-delay:.8s}
+
+@keyframes fadeUp{
+  to{opacity:1;transform:none;}
+}
+
+.block h2{
+  color:var(--main);
+  margin-bottom:10px;
+}
+
+/* NUEVO: player layout */
+.player{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.player img{
+  width:90px;
+  height:90px;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid rgba(0,255,225,0.4);
+  box-shadow:0 0 15px rgba(0,255,225,0.4);
+  transition:.3s;
+}
+
+.player img:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 25px var(--main);
+}
+.block p{
+  line-height:1.6;
+  opacity:.85;
+  white-space: pre-line;
+}
+
+/* BOTON */
+.back{
+  display:block;
+  text-align:center;
+  margin-top:30px;
+}
+
+.back a{
+  padding:10px 25px;
+  border:1px solid var(--main);
+  border-radius:30px;
+  color:var(--main);
+  text-decoration:none;
+}
+
+.back a:hover{
+  background:var(--main);
+  color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="guia.html">Guía</a>
+  <a href="reglas.html">Reglas</a>
+  <a href="historia.html">Historia</a>
+  <a href="evolucion.html">Evolución</a>
+  <a href="entrenamientos.html">Entrenamientos</a>
+  <a href="mercado.html">Mercado</a>
+  <a href="equipos.html">Equipos</a>
+  <a href="metavision.html">Metavisión</a>
+  <a href="reaccion.html">Reacción</a>
+  <a href="flujo.html">Flujo</a>
+</nav>
+
+<div class="container">
+
+<h1>Equipos</h1>
+
+<div class="block">
+  <div class="player">
+    <img src="modric.jpg">
+    <h2>Luka Modrić — AC Milan</h2>
+  </div>
+  <p>
+El fútbol no es una concesión al caos; incluso cuando el azar parece rozar la jugada, la verdadera superioridad nace del control absoluto de lo imprevisible. En esta filosofía, no se persigue el balón con desesperación, se le espera con intención. El error del rival no se fuerza: se provoca. Así se erige el Catenaccio, no como una simple estrategia defensiva, sino como una doctrina de lectura, paciencia y castigo. Cada movimiento del oponente es observado, absorbido, comprendido… y finalmente neutralizado.
+
+No hay prisa, no hay desorden. Solo una estructura que respira disciplina, donde cada jugador entiende que defender no es resistir, sino dominar sin la posesión. La belleza no se encuentra en la acumulación de pases, sino en la negación absoluta del espacio. Reducir, encerrar, asfixiar. Y cuando el rival, cegado por su propia frustración, deja al descubierto una grieta, el equipo responde con una transición precisa, quirúrgica, inevitable.
+
+Aquí, cada pieza no brilla por sí sola: encaja. Es un sistema donde la voluntad individual se somete a una conciencia colectiva superior, donde el sacrificio no es una carga, sino una identidad. El Catenaccio no teme retroceder, porque sabe exactamente cuándo avanzar. Y en ese contraste, en esa tensión entre contención y explosión, nace su verdadera fuerza.
+
+FORMACIÓN
+
+1 – 2 – 1 – 1
+
+Una estructura compacta, casi hermética, diseñada como un cerrojo perfecto. En el fondo, el líbero: la última conciencia, el ojo que todo lo ve. No marca, interpreta. No reacciona, anticipa. Es la sombra que corrige cualquier fisura antes de que se convierta en peligro. Por delante, dos defensores que no solo contienen, sino que ejecutan la presión inicial del sistema. Son los muros visibles, los que enfrentan, los que incomodan, los que obligan al rival a tomar decisiones equivocadas. En el centro, un mediocampista que encarna el equilibrio absoluto: recupera, distribuye y decide. Es el punto de inflexión, el instante en que la defensa se transforma en ataque, donde la recuperación se convierte en oportunidad. Y en la punta, un delantero que no vive del flujo constante, sino del instante perfecto. Frío, paciente, letal. Puede pasar desapercibido durante largos tramos, pero cuando el sistema se activa, cuando la transición se ejecuta con precisión, él es el destino final. Así, el equipo no persigue el partido: lo contiene, lo moldea, lo encierra. Y cuando decide abrir la puerta… el golpe es definitivo.
+
+ENTRENADOR: LUKA MODRIĆ
+
+Ya lejos del césped, Luka Modrić permanece en el juego desde otro lugar, pero con la misma esencia intacta. Como futbolista, su estilo nunca dependió del exceso, sino de la comprensión: jugaba con la mente antes que con el cuerpo. Cada toque tenía sentido, cada movimiento parecía anticipado, como si leyera el partido un segundo antes que todos. Ordenaba el caos con naturalidad, encontraba espacios invisibles y marcaba el ritmo con una elegancia silenciosa.
+
+Como entrenador, esa claridad se convierte en su sello. Sus equipos juegan con lógica, con intención, sin apresurarse ni perder el control. No busca el brillo vacío, sino la precisión colectiva; cada jugador entiende su rol y el porqué de cada acción. Modrić dirige como jugaba: pensando mejor que el rival, haciendo del fútbol un ejercicio de inteligencia antes que de impulso.
+</p>
+</div>
+
+<div class="block">
+  <div class="player">
+    <img src="cristiano.jpg">
+    <h2>Cristiano Ronaldo — Real Madrid</h2>
+  </div>
+  <p>
+El fútbol no es solo talento, es obsesión. La diferencia entre un jugador bueno y uno imparable está en la mentalidad. Aquí no se juega para participar, se juega para ganar, para romper límites y aplastar cualquier expectativa. La filosofía de este equipo nace del hambre constante, del inconformismo eterno, cada gol no es suficiente, cada victoria es solo el siguiente paso. No existe el “ya está hecho”, porque siempre se puede ir más allá. No buscamos la belleza innecesaria, buscamos la superioridad. Cada movimiento tiene un propósito, cada carrera tiene una intención, destruir al rival tanto física como mentalmente. La intensidad es innegociable, la disciplina es absoluta. El que no corre, no juega. El que no cree, no dura. Aquí se entrena para ser decisivo en los momentos que definen la historia, porque los grandes partidos no los ganan los equipos, los ganan los jugadores con carácter. Cada pieza del equipo está diseñada para potenciar su máximo rendimiento. No hay roles rígidos, hay responsabilidades claras: atacar con determinación y defender con orgullo. La mentalidad es simple, ser más rápidos, más fuertes y más letales que cualquiera. El sacrificio colectivo permite que el talento individual brille en el momento exacto.
+
+FORMACIÓN
+
+2 – 1 – 2
+
+Una estructura ofensiva pero más equilibrada, diseñada para sostener la presión sin perder capacidad letal. Dos defensores sólidos forman la base del equipo: uno más físico y agresivo, encargado del choque y la marca directa; el otro más táctico, con lectura de juego para anticipar y ordenar desde atrás. Por delante de ellos, un mediocampista total, el eje del sistema, encargado de conectar defensa y ataque, distribuir el balón con precisión y marcar el ritmo del partido. Es el cerebro que decide cuándo acelerar y cuándo castigar.
+
+En la zona ofensiva, dos atacantes letales que representan la esencia del sistema: uno dinámico, que rompe líneas, arrastra marcas y genera espacios con su movilidad constante; y el otro, el depredador del área, el que convierte cada oportunidad en gol. Esta formación no pierde agresividad, la canaliza con más control. No solo busca imponer… busca dominar y ejecutar sin margen de error.
+
+Aquí no se juega bonito, se juega para hacer historia.
+</p>
+</div>
+
+<div class="block">
+  <div class="player">
+    <img src="mesut.jpg">
+    <h2>Mesut Özil — Bayern Múnich</h2>
+  </div>
+  <p>
+En Múnich, ganar es una obligación, pero para mí, la forma de ganar es el verdadero legado. El Bayern no es solo potencia; es la maquinaria más perfecta del fútbol mundial, y mi labor es asegurar que esa máquina no solo arrolle, sino que lo haga con una armonía absoluta. Mi filosofía en el Allianz Arena se resume en una palabra: Leichtigkeit (ligereza). No quiero un equipo que sufra para recuperar el balón, quiero un equipo que haga que el rival se sienta pesado, lento e incapaz ante nuestra fluidez. Aquí, la presión no es correr tras el hombre, es cerrar las líneas de pase con la mirada. Si el rival no tiene el balón, está ciego; y si está ciego, nosotros somos los arquitectos de su caída.
+
+El ADN bávaro es de dominio, pero mi dominio es cerebral. No busco el 1-0 agónico, busco el 4-0 donde el tercer pase de cada jugada sea una obra que nadie esperaba. En este club, el talento individual debe estar al servicio de la visión colectiva. No permito el ego del regate innecesario; el verdadero ego se demuestra filtrando un pase de 30 metros que deja a tres defensas en el suelo sin siquiera tocarlos. Entrenamos para que el campo parezca más grande para nosotros y diminuto para ellos. En el Bayern de Özil, el fútbol no es un deporte de contacto... es una ciencia de intervalos.
+
+FORMACIÓN
+
+1 – 2 – 2
+
+Una estructura de diamante dinámico diseñada para la triangulación infinita y el control absoluto del ritmo. Un líbero de hierro y seda, el primer organizador, encargado de sostener al equipo con una lectura de juego impecable y una salida limpia desde el fondo. Dos motores creativos que actúan como el corazón del equipo; mediocampistas dinámicos capaces de filtrar balones imposibles y conectar todas las líneas con precisión quirúrgica. En la zona de ataque, dos finalizadores estéticos: uno encargado de flotar entre líneas para desordenar la defensa rival y generar espacios, y el otro, el definidor absoluto, un cirujano del área que solo necesita un toque sutil para transformar la asistencia perfecta en historia. Esta formación no busca el choque… busca el jaque mate.
+
+Mia San Mia, pero con la elegancia de un pase perfecto.
+</p>
+</div>
+
+<div class="block">
+  <div class="player">
+    <img src="hugo.jpg">
+    <h2>Vivien Hugo — Arsenal</h2>
+  </div>
+  <p>
+En este equipo no prevalece el más egoísta, sino el más inteligente. Aquí se impone quien comprende sus propias aptitudes, las acepta y las lleva hasta su máximo potencial.
+
+Se enseña un nuevo concepto de ego. El ego no es únicamente el deseo de ser la estrella, el protagonista absoluto o el nombre que todos recuerdan. El verdadero ego nace de cómo interpretas tu existencia dentro del campo: entender quién eres, qué puedes aportar y cómo, a partir de ello, alcanzas tu máximo rendimiento. Porque incluso quien pasa desapercibido puede convertirse en la pieza más fundamental.
+
+Este equipo no está formado por individualidades aisladas, sino por una maquinaria perfecta y arrolladora, donde cada engranaje cumple su función con precisión absoluta. No hay espacio para el azar. La suerte es un concepto débil, inestable… y depender de ella es un error. Aquí, todo responde a la lógica, al análisis y a la ejecución consciente.
+
+Pero contrario a lo que muchos podrían pensar, aquí no se busca crear un “número dos”. Se busca formar jugadores completos. Jugadores capaces de dominar todas las dimensiones del juego. Jugadores que no teman asumir un rol, adaptarse, o incluso sacrificarse si es necesario para sobrevivir o hacer funcionar al equipo.
+
+Esos jugadores son los verdaderamente indispensables.
+
+Formación y táctica
+
+2 - 2 - 1
+
+La formación de este equipo es sólida. Funciona como un sistema perfectamente estructurado, donde cada jugador comprende su rol dentro del campo y lo ejecuta con precisión. Sin embargo, es precisamente en esa aparente rigidez donde nace nuestra mayor fortaleza: la capacidad de romper el propio sistema. Porque aquí el juego no es estático. Cualquier jugador puede asumir cualquier rol en el momento necesario. Las posiciones no son límites, son puntos de partida. Los cambios, ya sean de posición o incluso de formación, no ocurren por fallo, sino por intención. Cada ajuste responde a una única meta: no concederle respiro al rival. Si el oponente logra descifrar una táctica, nosotros ya estamos un paso adelante. Evolucionamos, cambiamos, nos transformamos una y otra vez, hasta desestabilizar por completo su estructura y aplastar su resistencia.
+
+Dentro de esta dinámica, cada línea del equipo adquiere un significado más profundo. Los defensores no son solo el bastión que protege. Son el origen del juego, los arquitectos desde la base, quienes ordenan, dirigen y dan sentido a cada ataque desde el fondo. Los mediocampistas son el núcleo absoluto del equipo. Dominan el ritmo, el espacio y las transiciones. No retroceden ante la presión, la absorben, la controlan y la convierten en ventaja. El delantero trasciende el rol clásico de finalizador. No espera el balón, lo construye. Se asocia, participa, conecta y, cuando el momento lo exige, ejecuta con precisión. Es tanto creador como definidor, manteniendo la eficacia durante todo el partido.
+</p>
+</div>
+
+<div class="block">
+  <div class="player">
+    <img src="lisandro.jpg">
+    <h2>Lisandro López — Racing Club</h2>
+  </div>
+  <p>
+El fútbol no siempre es tenerla y jugar lindo… a veces es aguantar, bancársela y pegar en el momento justo. Este equipo no se desespera, no se regala. Juega con la cabeza. Porque acá no gana el que más tiene la pelota, gana el que sabe cuándo lastimar.
+
+La base es clara: orden, sacrificio y carácter. Defender no es una obligación… es una identidad. Todos corren, todos presionan, todos entienden que el arco propio es sagrado. Se achican los espacios, se incomoda al rival, se lo empuja al error. Y cuando el otro se apura… ahí es donde empieza nuestro partido.
+
+Cuando se recupera, no hay dudas. Salida rápida, directa, sin vueltas. Dos o tres toques y ya estás atacando. El contraataque no se piensa, se ejecuta. Es velocidad, precisión y decisión. Cada pase tiene intención, cada corrida es para romper, no para decorar.
+
+Y arriba está el distinto. El que no necesita mil chances, el que aparece cuando quema. Inteligente para moverse, vivo para leer la jugada y frío para definir. Es el tipo que te gana un partido con una sola pelota. El que entiende que en este sistema, una vale por diez.
+
+FORMACIÓN
+
+2 – 2 – 1
+
+Un equipo corto, sólido y difícil de superar. Dos defensores que no regalan nada, firmes en el fondo. Dos volantes que presionan, corren y salen rápido cuando se puede. Y arriba, uno solo… pero suficiente. Porque cuando la tiene, la jugada termina como tiene que terminar.
+
+Esto no es para gustar, es para competir. No es para lucirse, es para ganar. Que el rival tenga la pelota si quiere… nosotros tenemos lo más importante: la capacidad de definir.
+
+Acá no se juega lindo… se juega inteligente. Y cuando hay que golpear, se golpea fuerte.
+</p>
+</div>
+
+<div class="back">
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+</div>
+
+</body>
+</html>
